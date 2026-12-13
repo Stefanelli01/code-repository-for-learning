@@ -1,0 +1,1 @@
+"Between my kids, elderly parents, and myself, keeping track of paper vaccination cards is chaotic—we either lose them or miss booster shots by months. I need a digital vaccination manager where I can create separate profiles for each family member, log past vaccines with dates and batch numbers, and clearly see which booster doses are upcoming or overdue."

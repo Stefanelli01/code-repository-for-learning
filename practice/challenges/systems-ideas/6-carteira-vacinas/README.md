@@ -1,0 +1,1 @@
+Digital vaccination record manager to track immunization history, doses, and upcoming booster schedules.
