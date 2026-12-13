@@ -1,0 +1,1 @@
+Tournament management system to organize teams, match schedules, brackets, and standings.

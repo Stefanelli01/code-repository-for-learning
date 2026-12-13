@@ -1,0 +1,1 @@
+Class management system to organize student rosters, attendance, and academic grades.
