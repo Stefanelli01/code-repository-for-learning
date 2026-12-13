@@ -1,0 +1,1 @@
+Appointment scheduling system to manage client bookings, time slots, and service availability.
