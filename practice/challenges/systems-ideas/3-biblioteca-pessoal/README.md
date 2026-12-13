@@ -1,0 +1,1 @@
+Personal library manager to catalog books, track reading progress, and organize notes.
