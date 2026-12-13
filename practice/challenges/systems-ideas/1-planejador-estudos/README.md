@@ -1,0 +1,1 @@
+Study planner application to organize schedules, subjects, and study progress.
