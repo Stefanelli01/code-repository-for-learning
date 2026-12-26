@@ -1,0 +1,49 @@
+Cenário
+    O departamento de Recursos Humanos solicitou uma consulta com todos os funcionários cadastrados na empresa.
+
+Objetivo
+    Liste:
+        ● Nome do funcionário.
+        ● Cargo.
+        ● Salário.
+
+Código
+
+    SELECT
+        nome_funcionario,
+        cargo,
+        salario
+    FROM funcionarios;
+
+Resultado
+
+    Carlos Eduardo Almeida,Gerente Geral,8500.00
+    Fernanda Oliveira Souza,Gerente Loja,7200.00
+    Ricardo Martins Costa,Gerente Comercial,7800.00
+    Juliana Ferreira Lima,Supervisora,5500.00
+    Marcos Antônio Silva,Supervisor,5200.00
+    João Pedro Santos,Vendedor,3200.00
+    Maria Clara Oliveira,Vendedora,3100.00
+    Lucas Henrique Alves,Vendedor,3300.00
+    Ana Beatriz Costa,Vendedora,3000.00
+    Pedro Henrique Souza,Vendedor,3400.00
+    Camila Rodrigues Lima,Vendedora,3150.00
+    Rafael Mendes Silva,Vendedor,3500.00
+    Larissa Martins Rocha,Vendedora,3250.00
+    Gustavo Oliveira Santos,Vendedor,3600.00
+    Amanda Carvalho Lima,Vendedora,3050.00
+    Bruno Ferreira Santos,Caixa,2400.00
+    Patricia Alves Costa,Caixa,2500.00
+    Diego Martins Oliveira,Caixa,2350.00
+    Beatriz Souza Lima,Caixa,2450.00
+    Felipe Rodrigues Silva,Caixa,2600.00
+    Roberto Almeida,Auxiliar Estoque,2200.00
+    Carolina Mendes,Auxiliar Estoque,2300.00
+    Thiago Fernandes,Repositor,2100.00
+    Isabela Rocha,Repositor,2150.00
+    Daniel Costa,Separador,2250.00
+    Funcionário Sem Venda 01,Auxiliar,2000.00
+    Funcionário Sem Venda 02,Auxiliar,2050.00
+    Funcionário Sem Venda 03,Caixa,2400.00
+    Funcionário Sem Venda 04,Vendedor,3000.00
+    Funcionário Sem Venda 05,Vendedor,3100.00
